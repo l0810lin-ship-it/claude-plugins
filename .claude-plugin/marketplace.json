@@ -1,0 +1,14 @@
+{
+  "name": "aimanju-local-tools",
+  "owner": {
+    "name": "construct"
+  },
+  "description": "Local marketplace for custom plugins used in the ai漫剧 project",
+  "plugins": [
+    {
+      "name": "product-design",
+      "source": "./product-design",
+      "description": "Product design: ideation, prototyping, UX audits, and design QA from briefs, URLs, or images"
+    }
+  ]
+}

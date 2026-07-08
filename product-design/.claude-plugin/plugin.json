@@ -1,0 +1,11 @@
+{
+  "name": "product-design",
+  "description": "Turn early ideas into prototypes teams can review. Explore product directions, audit user flows, research user friction, prototype from a live URL, and make static screenshots interactive.",
+  "version": "1.0.0",
+  "author": {
+    "name": "OpenAI"
+  },
+  "homepage": "https://github.com/openai/role-specific-plugins/tree/main/plugins/product-design",
+  "license": "MIT",
+  "category": "Design"
+}
